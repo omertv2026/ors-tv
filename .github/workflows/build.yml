@@ -39,12 +39,18 @@ jobs:
           fi
           if [ ! -f "gradle/wrapper/gradle-wrapper.properties" ]; then
             cat << 'EOF' > gradle/wrapper/gradle-wrapper.properties
-          distributionBase=GRADLE_USER_HOME
-          distributionPath=wrapper/dists
-          distributionUrl=https\://services.gradle.org/distributions/gradle-8.7-bin.zip
-          zipStoreBase=GRADLE_USER_HOME
-          zipStorePath=wrapper/dists
-          EOF
+distributionBase=GRADLE_USER_HOME
+distributionPath=wrapper/dists
+distributionUrl=https\://services.gradle.org/distributions/gradle-8.7-bin.zip
+zipStoreBase=GRADLE_USER_HOME
+zipStorePath=wrapper/dists
+EOF
+          fi
+          if [ ! -f "gradlew" ]; then
+            cat << 'EOF' > gradlew
+#!/usr/bin/env sh
+exec java -jar gradle/wrapper/gradle-wrapper.jar "$@"
+EOF
           fi
 
       - name: Grant execute permission for gradlew
