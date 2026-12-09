@@ -1,0 +1,113 @@
+#EXTM3U
+
+# === ULUSAL ===
+#EXTINF:-1 tvg-name="GZT TV" group-title="Ulusal",GZT TV
+https://mn-nl.mncdn.com/gzttv/gzttv/playlist.m3u8
+#EXTINF:-1 tvg-name="TRT 1" group-title="Ulusal",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT 2" group-title="Ulusal",TRT 2
+https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Avaz" group-title="Ulusal",TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Kurdi" group-title="Ulusal",TRT Kurdî
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="ATV" group-title="Ulusal",ATV
+https://trkvz-live.daioncdn.net/atv/atv.m3u8
+#EXTINF:-1 tvg-name="A2" group-title="Ulusal",A2
+https://trkvz-live.daioncdn.net/a2tv/a2tv.m3u8
+#EXTINF:-1 tvg-name="NOW" group-title="Ulusal",NOW
+https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8
+#EXTINF:-1 tvg-name="Show TV" group-title="Ulusal",Show TV
+https://mn-nl.mncdn.com/blutv_showtv/smil:show_sd.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Kanal D" group-title="Ulusal",Kanal D
+https://mn-nl.mncdn.com/blutv_kanald/smil:kanald_sd.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Star TV" group-title="Ulusal",Star TV
+https://mn-nl.mncdn.com/blutv_star/smil:star_sd.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TV8" group-title="Ulusal",TV8
+https://mn-nl.mncdn.com/blutv_tv8/smil:tv8_sd.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TV8 Bucuk" group-title="Ulusal",TV8 Buçuk
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
+#EXTINF:-1 tvg-name="360 TV" group-title="Ulusal",360 TV
+https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+#EXTINF:-1 tvg-name="Kanal 7" group-title="Ulusal",Kanal 7
+https://live.kanal7.com/live/kanal7LiveDesktop/index.m3u8
+#EXTINF:-1 tvg-name="Kanal 7 Avrupa" group-title="Ulusal",Kanal 7 Avrupa
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
+#EXTINF:-1 tvg-name="Beyaz TV" group-title="Ulusal",Beyaz TV
+https://tv.ensonhaber.com/tv/tr/beyaztv/index.m3u8
+#EXTINF:-1 tvg-name="TVNET" group-title="Ulusal",TVNET
+https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
+#EXTINF:-1 tvg-name="Diyanet TV" group-title="Ulusal",Diyanet TV
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="VAV TV" group-title="Ulusal",VAV TV
+https://trkvz-live.ercdn.net/vavtv/vavtv.m3u8
+#EXTINF:-1 tvg-name="CNBC-e" group-title="Ulusal",CNBC-e
+http://stream.tvcdn.net/ekonomi/cnbc-e.m3u8
+#EXTINF:-1 tvg-name="4U TV" group-title="Ulusal",4U TV
+https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Aksu TV" group-title="Ulusal",Aksu TV
+https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
+#EXTINF:-1 tvg-name="Alanya Posta TV" group-title="Ulusal",Alanya Posta TV
+https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
+#EXTINF:-1 tvg-name="Anadolu Net TV" group-title="Ulusal",Anadolu Net TV
+https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
+#EXTINF:-1 tvg-name="Deniz Postasi TV" group-title="Ulusal",Deniz Postası TV
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
+
+# === HABER ===
+#EXTINF:-1 tvg-name="TRT Haber" group-title="Haber",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-name="A Haber" group-title="Haber",A Haber
+https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
+#EXTINF:-1 tvg-name="CNN TURK" group-title="Haber",CNN TÜRK
+https://tv.ensonhaber.com/tv/tr/cnnturk/index.m3u8
+#EXTINF:-1 tvg-name="Haberturk TV" group-title="Haber",Habertürk TV
+https://tv.ensonhaber.com/tv/tr/haberturk/index.m3u8
+#EXTINF:-1 tvg-name="TGRT Haber" group-title="Haber",TGRT Haber
+https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8
+#EXTINF:-1 tvg-name="TV100" group-title="Haber",TV100
+https://tv100-live.daioncdn.net/tv100/tv100.m3u8
+#EXTINF:-1 tvg-name="24 TV" group-title="Haber",24 TV
+https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Haber Global" group-title="Haber",Haber Global
+https://tv.ensonhaber.com/tv/tr/haberglobal/index.m3u8
+#EXTINF:-1 tvg-name="Akit TV" group-title="Haber",Akit TV
+https://akittv-live.ercdn.net/akittv/akittv.m3u8
+#EXTINF:-1 tvg-name="Ulke TV" group-title="Haber",Ülke TV
+https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
+#EXTINF:-1 tvg-name="DHA" group-title="Haber",DHA
+https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
+#EXTINF:-1 tvg-name="Bursa AS TV" group-title="Haber",Bursa AS TV
+https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
+#EXTINF:-1 tvg-name="TRT Turk" group-title="Haber",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Arabi" group-title="Haber",TRT Arabiya
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT World" group-title="Haber",TRT World
+https://tv-trtworld.live.trt.com.tr/master.m3u8
+
+# === SPOR ===
+#EXTINF:-1 tvg-name="TRT Spor" group-title="Spor",TRT Spor
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Spor Yildiz" group-title="Spor",TRT Spor Yıldız
+https://tv-trtsporyildiz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="A Spor" group-title="Spor",A Spor
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 tvg-name="HT Spor" group-title="Spor",HT Spor
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 tvg-name="FBTV" group-title="Spor",Fenerbahçe TV
+https://fbtv-live.mncdn.com/fbtv/fbtv/playlist.m3u8
+
+# === COCUK ===
+#EXTINF:-1 tvg-name="TRT Cocuk" group-title="Cocuk",TRT Çocuk
+https://tv-trtcocuk.live.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="Planet Cocuk" group-title="Cocuk",Planet Çocuk
+https://planet-live.ercdn.net/cocuk/cocuk_720p.m3u8
+#EXTINF:-1 tvg-name="BabyTV Turkiye" group-title="Cocuk",BabyTV Türkiye
+https://saran-live.ercdn.net/babytv/babytv.m3u8
+
+# === BELGESEL ===
+#EXTINF:-1 tvg-name="TRT Belgesel" group-title="Belgesel",TRT Belgesel
+https://tv-trtbelgesel.live.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TGRT Belgesel" group-title="Belgesel",TGRT Belgesel
+https://tv.ensonhaber.com/tv/tr/tgrtbelgesel/index.m3u8
