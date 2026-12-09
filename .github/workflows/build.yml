@@ -31,10 +31,20 @@ jobs:
         with:
           packages: 'platform-tools'
 
-      - name: Ensure Gradle Wrapper jar exists
+      - name: Ensure Gradle Wrapper exists
         run: |
+          mkdir -p gradle/wrapper
           if [ ! -f "gradle/wrapper/gradle-wrapper.jar" ]; then
-            gradle wrapper --gradle-version 8.7
+            curl -fsSL "https://raw.githubusercontent.com/gradle/gradle/v8.7.0/gradle/wrapper/gradle-wrapper.jar" -o gradle/wrapper/gradle-wrapper.jar
+          fi
+          if [ ! -f "gradle/wrapper/gradle-wrapper.properties" ]; then
+            cat << 'EOF' > gradle/wrapper/gradle-wrapper.properties
+          distributionBase=GRADLE_USER_HOME
+          distributionPath=wrapper/dists
+          distributionUrl=https\://services.gradle.org/distributions/gradle-8.7-bin.zip
+          zipStoreBase=GRADLE_USER_HOME
+          zipStorePath=wrapper/dists
+          EOF
           fi
 
       - name: Grant execute permission for gradlew
