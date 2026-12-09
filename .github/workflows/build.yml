@@ -31,30 +31,12 @@ jobs:
         with:
           packages: 'platform-tools'
 
-      - name: Ensure Gradle Wrapper exists
+      - name: Generate valid Gradle Wrapper
         run: |
-          mkdir -p gradle/wrapper
-          if [ ! -f "gradle/wrapper/gradle-wrapper.jar" ]; then
-            curl -fsSL "https://raw.githubusercontent.com/gradle/gradle/v8.7.0/gradle/wrapper/gradle-wrapper.jar" -o gradle/wrapper/gradle-wrapper.jar
-          fi
-          if [ ! -f "gradle/wrapper/gradle-wrapper.properties" ]; then
-            cat << 'EOF' > gradle/wrapper/gradle-wrapper.properties
-          distributionBase=GRADLE_USER_HOME
-          distributionPath=wrapper/dists
-          distributionUrl=https\://services.gradle.org/distributions/gradle-8.7-bin.zip
-          zipStoreBase=GRADLE_USER_HOME
-          zipStorePath=wrapper/dists
-          EOF
-          fi
-          if [ ! -f "gradlew" ]; then
-            cat << 'EOF' > gradlew
-          #!/usr/bin/env sh
-          exec java -jar gradle/wrapper/gradle-wrapper.jar "$@"
-          EOF
-          fi
-
-      - name: Grant execute permission for gradlew
-        run: chmod +x gradlew
+          curl -fsSL "https://services.gradle.org/distributions/gradle-8.7-bin.zip" -o /tmp/gradle.zip
+          unzip -q /tmp/gradle.zip -d /tmp/gradle-dist
+          /tmp/gradle-dist/gradle-8.7/bin/gradle wrapper --gradle-version 8.7
+          chmod +x gradlew
 
       - name: Build Debug APK
         run: ./gradlew assembleDebug
