@@ -33,6 +33,12 @@ jobs:
 
       - name: Generate valid Gradle Wrapper
         run: |
+          if [ ! -f "settings.gradle" ] && [ ! -f "settings.gradle.kts" ]; then
+            echo 'rootProject.name = "ORS-TV"' > settings.gradle
+            if [ -d "app" ]; then
+              echo 'include(":app")' >> settings.gradle
+            fi
+          fi
           curl -fsSL "https://services.gradle.org/distributions/gradle-8.7-bin.zip" -o /tmp/gradle.zip
           unzip -q /tmp/gradle.zip -d /tmp/gradle-dist
           /tmp/gradle-dist/gradle-8.7/bin/gradle wrapper --gradle-version 8.7
